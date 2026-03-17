@@ -3,6 +3,9 @@
 ## 📋 Overview
 Day 1 introduces the fundamental concepts of AI agents, their architecture, and how they differ from traditional AI models. This session lays the foundation for understanding agent-based systems and their practical applications.
 
+https://www.youtube.com/watch?v=kpRyiJUUFxY
+
+
 ---
 
 ## 🎯 Learning Objectives
